@@ -1,0 +1,158 @@
+body{
+  background: linear-gradient(45deg, #f77c7c, #6897cd);
+  background-size: cover;
+  
+  /*background: linear-gradient(135deg, rgb(241, 218, 155) 0%, #fff5e0 100%);*/
+  font-family: 'Times New Roman', Times, serif
+}
+.nav-wrap{
+  /* place and center the trigger+nav */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  
+  gap: 10px;
+  /* optional: adjust positioning if you want fixed in a corner:
+     position: fixed;
+     top: 20px;
+     right: 20px;
+  */
+}
+.circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: url("./images/NClogo2.png") no-repeat center/cover;
+  display: inline-block;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.509);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: brown;
+  font-weight: bold;
+  user-select: none;
+}
+.circle:hover { 
+  transform: scale(1.08); 
+  box-shadow: 0 6px 12px rgba(242, 239, 239, 0.581);
+  background-color: hsla(157, 61%, 43%, 0.8);
+  color: wheat;
+}
+
+nav {
+  background-color: linear-gradient(45deg, #4687d2 , #f3dfdf);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.631);
+  padding: 20px 20px;
+  width: 400px;
+  font-size: 20px;
+  color: brown;
+  border-radius: 25px;
+  margin: 0;
+  text-align: center;
+  transform: translateY(-10px) scale(0.98);
+  opacity: 0;
+  pointer-events: none; /* don't let it be clickable when hidden */
+  transition: transform 500ms cubic-bezier(.2,.8,.2,1), opacity 500ms ease;
+}
+.nav-wrap:hover nav,
+.nav-wrap:focus-within nav {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.a1 {
+  color: inherit;
+  text-decoration:solid;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px;
+}
+
+
+.a1:hover,
+.a1:focus {
+  background-color: linear-gradient(45deg, #267bdd , #f3dfdf);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.575);
+  text-decoration:solid;
+  border-radius: 20px;
+  color: wheat;
+  
+}
+h1 {
+  text-align: center;
+  
+  color: brown;
+  font-size: 60px;
+  margin-top: 40px;
+}
+h2 {
+  text-align: center;
+  color: brown;
+  font-size: 40px;
+  margin-top: 30px;
+}
+p{
+  font-family:garamond, serif;
+  font-size: 25px;
+  color: rgb(254, 254, 254);
+  margin: 20px;
+}
+
+img{
+  border-radius: 5%;
+  margin-left: 20px;
+  
+}
+iframe{
+  border-radius: 20%;
+  margin-left: 20px;
+}
+#contact{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+iframe {
+  display: block;
+  margin: 0 auto;
+}
+.preview-btn{
+  background-color: hsla(47, 58%, 44%, 0.8);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.631);
+  padding: 10px 20px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: brown;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+.preview-btn:hover {
+  background-color: hsla(47, 45%, 35%, 0.8);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.581);
+  color: wheat;
+}
+.preview-btn:active {
+  transform: scale(0.98);
+}
+.projects-links{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  row-gap: 20px;
+  column-gap: 20px;
+  width: fit-content;
+  color: rgb(254, 254, 254);
+  padding: 10px;
+  align-items: center;
+  font-size: 20px;
+}
+.projects-links-container{
+  display: flex;
+  justify-content: center;
+}
